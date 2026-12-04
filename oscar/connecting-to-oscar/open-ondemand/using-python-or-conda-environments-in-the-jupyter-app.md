@@ -8,7 +8,7 @@ We recommend all users to install Python packages within an environment. This ca
 
 1. Open a terminal on Oscar.
 2. Load the relevant python module and create and/or activate the environment. See this page for more information about creating [virtual environments](https://docs.ccv.brown.edu/oscar/software/python-installs#using-virtualenv).
-3. Run `pip install notebook` to install Jupyter notebook, if not already installed.
+3. Run `pip install jupyterlab` to install Jupyter notebook, if not already installed.
 4. Run `pip install ipykernel` to install ipykernel in this environment.
 5. Run `python -m ipykernel install --user --name=<myenv>` where `<myenv>` is the name of the environment.
 
@@ -30,14 +30,14 @@ We recommend all users to install Python packages within an environment. This ca
 
 1. Open a terminal on Oscar.
 2. Activate the conda environment.
-3. Run `pip install notebook` to install Jupyter notebook, if not already installed.
+3. Run `pip install jupyterlab` to install Jupyter notebook, if not already installed.
 4. Run `pip install ipykernel` to install ipykernel in this environment.
 5. Run `python -m ipykernel install --user --name=<myenv>` where `<myenv>` is the name of the environment.
 
 ### Launching Jupyter Notebook (Conda)
 
 1. Open the "Basic Jupyter Notebook with Anaconda" app on the Open OnDemand interface
-2. Under "Oscar Anaconda module", choose "anaconda/2020.02"
+2. Under "Oscar Anaconda module", choose "anaconda"
 3. Enter the name of the conda environment in "Conda Env"
 4. Choose the other options as required.
 5. Click "Launch" to start the job
