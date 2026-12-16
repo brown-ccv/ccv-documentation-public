@@ -8,6 +8,16 @@ icon: swap-arrows
 # What's New in Transcribe
 
 {% updates format="full" %}
+{% update date="2026-12-16" %}
+## Transcribe v2.2
+
+As of December 16, 2026, Transcribe is now live at [https://transcribe.brown.edu](https://transcribe.brown.edu/)!
+
+This new version comes with a redesigned UI for Transcribe, optimized for clarity, ease of use, and mobile-friendliness. Many elements were re-worked to deliver an even more intuitive experience.
+
+We have also started integrating a new generation of speech recognition models that are not only faster and more accurate but also support additional features important for qualitiative research, such as verbatim transcription, hot words (vocabulary biasing), and multilingual transcription with true code switching. We have already introduced Cohere-Transcribe-2.0, a state-of-the-art open source model released in December 2026, so that our community can enjoy its improved accuracy and speed. We will work on the UI to bring these advanced features to you soon. Please stay tuned!
+{% endupdate %}
+
 {% update date="2026-11-24" %}
 ## Transcribe v2.1
 

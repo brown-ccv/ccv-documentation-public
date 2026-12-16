@@ -42,7 +42,7 @@ layout:
 
 ## Main Features
 
-**Live Site:** [https://ai.ccv.brown.edu/transcribe](https://ai.ccv.brown.edu/transcribe)
+**Live Site:** [https://transcribe.brown.edu](https://transcribe.brown.edu)
 
 ### Supported workflows
 
@@ -70,11 +70,10 @@ Brown must store your data on your behalf to do transcription services for you a
 
 {% hint style="warning" %}
 _Transcribe_ only stores audio and transcription data **temporarily**. It is not a long-term storage service. Download and securely store your transcriptions as soon as they are available. See [downloading-transcriptions](downloading-transcriptions/ "mention") for more information.\
-OIT/CCV automatically deletes _Transcribe_ audio after **7 days** and reserves the right to clear _Transcribe_ of all data as needed. OIT/CCV is not responsible for any data loss resulting from use of this service. \
-The [Brown University Code of Conduct](https://policy.brown.edu/policy/code-conduct) applies to _Transcribe_ and all IT services at Brown.&#x20;
+OIT/CCV automatically deletes _Transcribe_ audio after **7 days** and reserves the right to clear _Transcribe_ of all data as needed. OIT/CCV is not responsible for any data loss resulting from use of this service.\
+The [Brown University Code of Conduct](https://policy.brown.edu/policy/code-conduct) applies to _Transcribe_ and all IT services at Brown.
 {% endhint %}
 
 ## Usage Limit
 
 Each user has a daily usage limit of **20 hours** of total audio/video files. Once this limit is reached, the user will have to wait until the next day to submit more transcription jobs.
-

@@ -6,7 +6,7 @@ description: >-
 
 # Getting started
 
-**Live Site:** [https://ai.ccv.brown.edu/transcribe](https://ai.ccv.brown.edu/transcribe)
+**Live Site:** [https://transcribe.brown.edu](https://transcribe.brown.edu)
 
 ### Logging in
 
